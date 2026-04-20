@@ -1,0 +1,33 @@
+[0.759s] Invoking command in '/home/tuanlh/diffbot_ws/src/diffbot_bringup': PYTHONPATH=/home/tuanlh/diffbot_ws/build/diffbot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tuanlh/diffbot_ws/install/diffbot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/diffbot_bringup build --build-base /home/tuanlh/diffbot_ws/build/diffbot_bringup/build install --record /home/tuanlh/diffbot_ws/build/diffbot_bringup/install.log --single-version-externally-managed install_data
+[0.936s] running egg_info
+[0.936s] creating ../../build/diffbot_bringup/diffbot_bringup.egg-info
+[0.936s] writing ../../build/diffbot_bringup/diffbot_bringup.egg-info/PKG-INFO
+[0.936s] writing dependency_links to ../../build/diffbot_bringup/diffbot_bringup.egg-info/dependency_links.txt
+[0.936s] writing entry points to ../../build/diffbot_bringup/diffbot_bringup.egg-info/entry_points.txt
+[0.937s] writing requirements to ../../build/diffbot_bringup/diffbot_bringup.egg-info/requires.txt
+[0.937s] writing top-level names to ../../build/diffbot_bringup/diffbot_bringup.egg-info/top_level.txt
+[0.937s] writing manifest file '../../build/diffbot_bringup/diffbot_bringup.egg-info/SOURCES.txt'
+[0.938s] reading manifest file '../../build/diffbot_bringup/diffbot_bringup.egg-info/SOURCES.txt'
+[0.938s] writing manifest file '../../build/diffbot_bringup/diffbot_bringup.egg-info/SOURCES.txt'
+[0.938s] running build
+[0.938s] running build_py
+[0.938s] creating /home/tuanlh/diffbot_ws/build/diffbot_bringup/build
+[0.939s] creating /home/tuanlh/diffbot_ws/build/diffbot_bringup/build/lib
+[0.939s] creating /home/tuanlh/diffbot_ws/build/diffbot_bringup/build/lib/diffbot_bringup
+[0.939s] copying diffbot_bringup/__init__.py -> /home/tuanlh/diffbot_ws/build/diffbot_bringup/build/lib/diffbot_bringup
+[0.939s] running install
+[0.939s] running install_lib
+[0.939s] creating /home/tuanlh/diffbot_ws/install/diffbot_bringup/lib/python3.10/site-packages/diffbot_bringup
+[0.939s] copying /home/tuanlh/diffbot_ws/build/diffbot_bringup/build/lib/diffbot_bringup/__init__.py -> /home/tuanlh/diffbot_ws/install/diffbot_bringup/lib/python3.10/site-packages/diffbot_bringup
+[0.939s] byte-compiling /home/tuanlh/diffbot_ws/install/diffbot_bringup/lib/python3.10/site-packages/diffbot_bringup/__init__.py to __init__.cpython-310.pyc
+[0.940s] running install_data
+[0.940s] creating /home/tuanlh/diffbot_ws/install/diffbot_bringup/share/ament_index
+[0.940s] creating /home/tuanlh/diffbot_ws/install/diffbot_bringup/share/ament_index/resource_index
+[0.940s] creating /home/tuanlh/diffbot_ws/install/diffbot_bringup/share/ament_index/resource_index/packages
+[0.940s] copying resource/diffbot_bringup -> /home/tuanlh/diffbot_ws/install/diffbot_bringup/share/ament_index/resource_index/packages
+[0.940s] copying package.xml -> /home/tuanlh/diffbot_ws/install/diffbot_bringup/share/diffbot_bringup
+[0.940s] running install_egg_info
+[0.942s] Copying ../../build/diffbot_bringup/diffbot_bringup.egg-info to /home/tuanlh/diffbot_ws/install/diffbot_bringup/lib/python3.10/site-packages/diffbot_bringup-0.0.0-py3.10.egg-info
+[0.942s] running install_scripts
+[0.958s] writing list of installed files to '/home/tuanlh/diffbot_ws/build/diffbot_bringup/install.log'
+[0.977s] Invoked command in '/home/tuanlh/diffbot_ws/src/diffbot_bringup' returned '0': PYTHONPATH=/home/tuanlh/diffbot_ws/build/diffbot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tuanlh/diffbot_ws/install/diffbot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/diffbot_bringup build --build-base /home/tuanlh/diffbot_ws/build/diffbot_bringup/build install --record /home/tuanlh/diffbot_ws/build/diffbot_bringup/install.log --single-version-externally-managed install_data

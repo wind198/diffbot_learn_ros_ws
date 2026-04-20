@@ -1,0 +1,6 @@
+Invoking command in '/home/tuanlh/diffbot_ws/build/diffbot_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/tuanlh/diffbot_ws/src/diffbot_msgs -DCMAKE_INSTALL_PREFIX=/home/tuanlh/diffbot_ws/install/diffbot_msgs
+Invoked command in '/home/tuanlh/diffbot_ws/build/diffbot_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/tuanlh/diffbot_ws/src/diffbot_msgs -DCMAKE_INSTALL_PREFIX=/home/tuanlh/diffbot_ws/install/diffbot_msgs
+Invoking command in '/home/tuanlh/diffbot_ws/build/diffbot_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/tuanlh/diffbot_ws/build/diffbot_msgs -- -j32 -l32
+Invoked command in '/home/tuanlh/diffbot_ws/build/diffbot_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/tuanlh/diffbot_ws/build/diffbot_msgs -- -j32 -l32
+Invoking command in '/home/tuanlh/diffbot_ws/build/diffbot_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/tuanlh/diffbot_ws/build/diffbot_msgs
+Invoked command in '/home/tuanlh/diffbot_ws/build/diffbot_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/tuanlh/diffbot_ws/build/diffbot_msgs

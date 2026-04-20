@@ -1,0 +1,98 @@
+<?xml version="1.0"?>
+<robot name="diffbot" xmlns:xacro="http://ros.org/wiki/xacro">
+
+  <!-- ========================================================= -->
+  <!-- 1. GLOBAL PARAMETERS                                       -->
+  <!-- These make robot tuning easier (wheel radius, etc.)       -->
+  <!-- ========================================================= -->
+
+  <xacro:property name="wheel_radius" value="0.05"/>
+  <xacro:property name="wheel_width"  value="0.02"/>
+  <xacro:property name="wheel_base"   value="0.30"/>
+  <xacro:property name="robot_height" value="0.15"/>
+
+  <!-- ========================================================= -->
+  <!-- 2. BASE LINK (MAIN BODY OF ROBOT)                          -->
+  <!-- ========================================================= -->
+
+  <link name="base_link">
+    <visual>
+      <geometry>
+        <box size="0.3 0.2 0.1"/>
+      </geometry>
+      <material name="Blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+
+    <collision>
+      <geometry>
+        <box size="0.3 0.2 0.1"/>
+      </geometry>
+    </collision>
+
+    <inertial>
+      <mass value="5.0"/>
+      <origin xyz="0 0 0"/>
+      <inertia ixx="0.1" iyy="0.1" izz="0.1"
+               ixy="0.0" ixz="0.0" iyz="0.0"/>
+    </inertial>
+  </link>
+
+  <!-- ========================================================= -->
+  <!-- 3. LEFT WHEEL                                              -->
+  <!-- ========================================================= -->
+
+  <link name="left_wheel_link">
+    <visual>
+      <geometry>
+        <cylinder radius="${wheel_radius}" length="${wheel_width}"/>
+      </geometry>
+      <material name="Black"/>
+    </visual>
+  </link>
+
+  <joint name="left_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="left_wheel_link"/>
+    <origin xyz="0 ${wheel_base/2} -0.05" rpy="1.5708 0 0"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+
+  <!-- ========================================================= -->
+  <!-- 4. RIGHT WHEEL                                             -->
+  <!-- ========================================================= -->
+
+  <link name="right_wheel_link">
+    <visual>
+      <geometry>
+        <cylinder radius="${wheel_radius}" length="${wheel_width}"/>
+      </geometry>
+      <material name="Black"/>
+    </visual>
+  </link>
+
+  <joint name="right_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="right_wheel_link"/>
+    <origin xyz="0 -${wheel_base/2} -0.05" rpy="1.5708 0 0"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+
+  <!-- ========================================================= -->
+  <!-- 5. INCLUDE ros2_control (SEPARATE FILE)                   -->
+  <!-- ========================================================= -->
+
+  <xacro:include filename="ros2_control.xacro"/>
+
+  <xacro:ros2_control_diffbot/>
+
+  <!-- ========================================================= -->
+  <!-- 6. INCLUDE GAZEBO SIMULATION                              -->
+  <!-- ========================================================= -->
+
+  <xacro:include filename="gazebo.xacro"/>
+
+  <xacro:gazebo_diffbot/>
+
+</robot>

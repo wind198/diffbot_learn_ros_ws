@@ -1,0 +1,2 @@
+Invoking command in '/home/tuanlh/diffbot_ws/build/diffbot_control': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/tuanlh/diffbot_ws/src/diffbot_control -DCMAKE_INSTALL_PREFIX=/home/tuanlh/diffbot_ws/install/diffbot_control
+Invoked command in '/home/tuanlh/diffbot_ws/build/diffbot_control' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/tuanlh/diffbot_ws/src/diffbot_control -DCMAKE_INSTALL_PREFIX=/home/tuanlh/diffbot_ws/install/diffbot_control

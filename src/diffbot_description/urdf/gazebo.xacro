@@ -1,0 +1,66 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://ros.org/wiki/xacro">
+
+  <!-- ========================================================= -->
+  <!-- GAZEBO SIMULATION SETUP                                   -->
+  <!-- This file ONLY affects simulation, not real robot         -->
+  <!-- ========================================================= -->
+
+  <xacro:macro name="gazebo_diffbot">
+
+    <!-- ======================================================= -->
+    <!-- 1. ROBOT MATERIAL PROPERTIES                            -->
+    <!-- ======================================================= -->
+
+    <gazebo reference="base_link">
+      <material>Gazebo/Blue</material>
+      <mu1>0.8</mu1>   <!-- friction -->
+      <mu2>0.8</mu2>
+      <selfCollide>false</selfCollide>
+      <gravity>true</gravity>
+    </gazebo>
+
+    <!-- ======================================================= -->
+    <!-- 2. LEFT WHEEL FRICTION SETTINGS                         -->
+    <!-- ======================================================= -->
+
+    <gazebo reference="left_wheel_link">
+      <material>Gazebo/Black</material>
+
+      <!-- high friction prevents slipping -->
+      <mu1>1.0</mu1>
+      <mu2>1.0</mu2>
+    </gazebo>
+
+    <!-- ======================================================= -->
+    <!-- 3. RIGHT WHEEL FRICTION SETTINGS                        -->
+    <!-- ======================================================= -->
+
+    <gazebo reference="right_wheel_link">
+      <material>Gazebo/Black</material>
+
+      <mu1>1.0</mu1>
+      <mu2>1.0</mu2>
+    </gazebo>
+
+    <!-- ======================================================= -->
+    <!-- 4. ROS2_CONTROL GAZEBO PLUGIN                           -->
+    <!-- Bridges Gazebo physics <-> ros2_control                 -->
+    <!-- ======================================================= -->
+
+    <gazebo>
+      <plugin name="gazebo_ros2_control" filename="libgazebo_ros2_control.so">
+
+        <!-- IMPORTANT:
+             This must match ros2_control name above -->
+        <robot_param>robot_description</robot_param>
+
+        <!-- Gazebo updates rate -->
+        <update_rate>100.0</update_rate>
+
+      </plugin>
+    </gazebo>
+
+  </xacro:macro>
+
+</robot>

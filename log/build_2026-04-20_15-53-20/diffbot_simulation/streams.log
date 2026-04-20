@@ -1,0 +1,33 @@
+[0.745s] Invoking command in '/home/tuanlh/diffbot_ws/src/diffbot_simulation': PYTHONPATH=/home/tuanlh/diffbot_ws/build/diffbot_simulation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tuanlh/diffbot_ws/install/diffbot_simulation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/diffbot_simulation build --build-base /home/tuanlh/diffbot_ws/build/diffbot_simulation/build install --record /home/tuanlh/diffbot_ws/build/diffbot_simulation/install.log --single-version-externally-managed install_data
+[0.923s] running egg_info
+[0.924s] creating ../../build/diffbot_simulation/diffbot_simulation.egg-info
+[0.924s] writing ../../build/diffbot_simulation/diffbot_simulation.egg-info/PKG-INFO
+[0.924s] writing dependency_links to ../../build/diffbot_simulation/diffbot_simulation.egg-info/dependency_links.txt
+[0.924s] writing entry points to ../../build/diffbot_simulation/diffbot_simulation.egg-info/entry_points.txt
+[0.924s] writing requirements to ../../build/diffbot_simulation/diffbot_simulation.egg-info/requires.txt
+[0.924s] writing top-level names to ../../build/diffbot_simulation/diffbot_simulation.egg-info/top_level.txt
+[0.925s] writing manifest file '../../build/diffbot_simulation/diffbot_simulation.egg-info/SOURCES.txt'
+[0.925s] reading manifest file '../../build/diffbot_simulation/diffbot_simulation.egg-info/SOURCES.txt'
+[0.926s] writing manifest file '../../build/diffbot_simulation/diffbot_simulation.egg-info/SOURCES.txt'
+[0.926s] running build
+[0.926s] running build_py
+[0.926s] creating /home/tuanlh/diffbot_ws/build/diffbot_simulation/build
+[0.926s] creating /home/tuanlh/diffbot_ws/build/diffbot_simulation/build/lib
+[0.926s] creating /home/tuanlh/diffbot_ws/build/diffbot_simulation/build/lib/diffbot_simulation
+[0.926s] copying diffbot_simulation/__init__.py -> /home/tuanlh/diffbot_ws/build/diffbot_simulation/build/lib/diffbot_simulation
+[0.926s] running install
+[0.927s] running install_lib
+[0.927s] creating /home/tuanlh/diffbot_ws/install/diffbot_simulation/lib/python3.10/site-packages/diffbot_simulation
+[0.927s] copying /home/tuanlh/diffbot_ws/build/diffbot_simulation/build/lib/diffbot_simulation/__init__.py -> /home/tuanlh/diffbot_ws/install/diffbot_simulation/lib/python3.10/site-packages/diffbot_simulation
+[0.927s] byte-compiling /home/tuanlh/diffbot_ws/install/diffbot_simulation/lib/python3.10/site-packages/diffbot_simulation/__init__.py to __init__.cpython-310.pyc
+[0.928s] running install_data
+[0.928s] creating /home/tuanlh/diffbot_ws/install/diffbot_simulation/share/ament_index
+[0.928s] creating /home/tuanlh/diffbot_ws/install/diffbot_simulation/share/ament_index/resource_index
+[0.928s] creating /home/tuanlh/diffbot_ws/install/diffbot_simulation/share/ament_index/resource_index/packages
+[0.928s] copying resource/diffbot_simulation -> /home/tuanlh/diffbot_ws/install/diffbot_simulation/share/ament_index/resource_index/packages
+[0.928s] copying package.xml -> /home/tuanlh/diffbot_ws/install/diffbot_simulation/share/diffbot_simulation
+[0.928s] running install_egg_info
+[0.930s] Copying ../../build/diffbot_simulation/diffbot_simulation.egg-info to /home/tuanlh/diffbot_ws/install/diffbot_simulation/lib/python3.10/site-packages/diffbot_simulation-0.0.0-py3.10.egg-info
+[0.930s] running install_scripts
+[0.946s] writing list of installed files to '/home/tuanlh/diffbot_ws/build/diffbot_simulation/install.log'
+[0.969s] Invoked command in '/home/tuanlh/diffbot_ws/src/diffbot_simulation' returned '0': PYTHONPATH=/home/tuanlh/diffbot_ws/build/diffbot_simulation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tuanlh/diffbot_ws/install/diffbot_simulation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/diffbot_simulation build --build-base /home/tuanlh/diffbot_ws/build/diffbot_simulation/build install --record /home/tuanlh/diffbot_ws/build/diffbot_simulation/install.log --single-version-externally-managed install_data
